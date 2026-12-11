@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Belum — portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../static/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="#inicio" class="logo">Anna Belum</a>
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacao">Formação</a>
+        <a href="#projetos">Atividades</a>
+        <a href="#certificacoes">Certificações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="hero-header">
+          <img src="../static/foto-anna.jpg" alt="Fotografia de perfil de Anna Belum" class="profile-pic" />
+          <div class="hero-text">
+            <p class="location">São Paulo, SP</p>
+            <h1>Anna Belum</h1>
+            <h2>Programadora • Análise e Desenvolvimento de Sistemas</h2>
+            <p class="intro">
+              Estudante de Desenvolvimento de Sistemas, interessada em tecnologia e programação. Tenho facilidade em desenvolver ideias criativas e transformá-las em soluções funcionais, unindo criatividade e pensamento lógico.
+            </p>
+            <div class="actions">
+              <a href="#contato" class="btn btn-dark">Entrar em contato</a>
+              <a href="../static/curriculo-anna-belum.pdf" download class="btn btn-light">Baixar CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <h3>Sobre mim</h3>
+        <p>
+          Sou estudante de Análise e Desenvolvimento de Sistemas em São Paulo e tenho interesse por tecnologia, programação e criação de projetos.
+        </p>
+        <p>
+          Gosto de pensar em ideias novas, explorar possibilidades e descobrir como transformar essas ideias em algo real por meio da tecnologia. Tenho conhecimentos em <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, <strong>Python</strong>, <strong>C#</strong> e <strong>MySQL</strong>, e gosto especialmente da área de Desenvolvimento Front-End.
+        </p>
+        <p>
+          Estou em busca da minha primeira oportunidade na área, onde possa colocar meus conhecimentos em prática, aprender com novos desafios e contribuir com ideias e criatividade.
+        </p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section">
+      <div class="container">
+        <h3>Habilidades Técnicas</h3>
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <h4>HTML5</h4>
+            <p>Estruturação semântica de páginas web, formulários, links e boas práticas de acessibilidade.</p>
+          </li>
+          <li class="skill-card">
+            <h4>CSS3</h4>
+            <p>Estilização responsiva com Flexbox, CSS Grid, media queries e estados interativos.</p>
+          </li>
+          <li class="skill-card">
+            <h4>JavaScript</h4>
+            <p>Manipulação do DOM, validação de dados, eventos e interatividade no navegador.</p>
+          </li>
+          <li class="skill-card">
+            <h4>Python</h4>
+            <p>Lógica de programação, estruturação de rotas web com Flask e tratamento de dados.</p>
+          </li>
+          <li class="skill-card">
+            <h4>C#</h4>
+            <p>Programação orientada a objetos, estruturas de decisão e lógica aplicada a sistemas.</p>
+          </li>
+          <li class="skill-card">
+            <h4>MySQL</h4>
+            <p>Modelagem de bancos de dados relacionais, criação de tabelas e consultas SQL.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="formacao" class="section">
+      <div class="container">
+        <h3>Formação Acadêmica</h3>
+        <div class="card card-body">
+          <div class="card-top">
+            <div>
+              <h4>Técnico em Análise e Desenvolvimento de Sistemas</h4>
+              <p class="muted">SENAI • São Paulo, SP</p>
+            </div>
+            <span class="badge-active">Em andamento</span>
+          </div>
+          <p class="small">Período: 2026 – 2027</p>
+          <p class="course-topics">
+            <strong>Principais conhecimentos adquiridos:</strong> Desenvolvimento Web (HTML5, CSS3 e JavaScript), Lógica de Programação, Programação Orientada a Objetos (C# e Python), Engenharia de Software e Banco de Dados Relacional (MySQL).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <h3>Experiências e Atividades Desenvolvidas</h3>
+
+        <div class="projects-list">
+
+          <article class="card">
+            <div class="project-images">
+              <a href="../static/provadorum.png" target="_blank">
+                <img src="../static/provadorum.png" alt="Tela de inserção de medidas do Provador Virtual Lumina" />
+              </a>
+              <a href="../static/provadordois.png" target="_blank">
+                <img src="../static/provadordois.png" alt="Tela de sugestão de tamanho do Provador Virtual Lumina" />
+              </a>
+            </div>
+
+            <div class="card-body">
+              <div class="card-top">
+                <h4>1. Lumina — Provador Virtual Interativo</h4>
+                <div class="tags">
+                  <span>Python</span><span>Flask</span><span>JavaScript</span><span>HTML5 / CSS3</span><span>SVG</span>
+                </div>
+              </div>
+
+              <p>
+                Aplicação web desenvolvida para cálculo de medidas corporais e recomendação de vestuário. Ajusta dinamicamente um manequim em <strong>SVG</strong> conforme altura, peso, medidas e tom de pele informados pelo usuário, indicando o caimento ideal no busto, cintura e quadril.
+              </p>
+
+              <a href="https://github.com/belumzete/provador-virtual" target="_blank" rel="noopener noreferrer" class="pill-btn">Ver no GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="project-images">
+              <a href="../static/lumusum.png" target="_blank">
+                <img src="../static/lumusum.png" alt="Painel principal e gráfico de vendas do Dashboard Lumus" />
+              </a>
+              <a href="../static/lumusdois.png" target="_blank">
+                <img src="../static/lumusdois.png" alt="Tabela de últimos pedidos do Dashboard Lumus" />
+              </a>
+            </div>
+
+            <div class="card-body">
+              <div class="card-top">
+                <h4>2. Lumus — Painel Administrativo de Gestão</h4>
+                <div class="tags">
+                  <span>HTML5</span><span>CSS3</span><span>Flexbox / Grid</span><span>UI Design</span>
+                </div>
+              </div>
+
+              <p>
+                Interface de painel administrativo desenvolvida para o controle de um ateliê de velas aromáticas e home decor. Conta com menu lateral fixo, cartões de indicadores (clientes, estoque, pedidos e faturamento), gráfico semanal de vendas e tabela de acompanhamento de status dos pedidos.
+              </p>
+
+              <a href="https://github.com/belumzete/lumus" target="_blank" rel="noopener noreferrer" class="pill-btn">Ver no GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="project-images">
+              <a href="../static/carrinhoum.png" target="_blank">
+                <img src="../static/carrinhoum.png" alt="Tela inicial de listas do sistema Meus Carrinhos" />
+              </a>
+              <a href="../static/carrinhodois.png" target="_blank">
+                <img src="../static/carrinhodois.png" alt="Listas temáticas organizadas no sistema Meus Carrinhos" />
+              </a>
+            </div>
+
+            <div class="card-body">
+              <div class="card-top">
+                <h4>3. Meus Carrinhos — Organizador de Compras</h4>
+                <div class="tags">
+                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>E-commerce</span>
+                </div>
+              </div>
+
+              <p>
+                Funcionalidade de e-commerce que permite ao usuário criar, pesquisar e gerenciar múltiplas listas de compras personalizadas por ocasião (como Trabalho, Viagem e Jantar Especial), exibindo quantidade de itens, subtotal em tempo real e ações rápidas de edição e compra.
+              </p>
+
+              <a href="https://github.com/belumzete" target="_blank" rel="noopener noreferrer" class="pill-btn">Ver no GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificacoes" class="section">
+      <div class="container">
+        <h3>Certificações Complementares</h3>
+        <ul class="cert-list">
+          <li class="cert-item">
+            <div><h4>Hackathon Maker — Ciência de Dados e Negócios</h4><p>ESPM • 8h • 2026</p></div>
+            <a href="../static/espm.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Fundamentos de Inteligência Artificial e Análise de Dados</h4><p>SENAI-SP • 40h • 2026</p></div>
+            <a href="../static/senaium.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Fluência - Fundamentos da Inteligência Artificial</h4><p>SENAI-SP • 8h • 2026</p></div>
+            <a href="../static/senaidois.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Desvendando a Descarbonização</h4><p>SENAI-SP • 20h • 2026</p></div>
+            <a href="../static/senaitres.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Por Dentro da Segurança Cibernética</h4><p>SENAI-SP • 4h • 2026</p></div>
+            <a href="../static/senaiquatro.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Excel Básico</h4><p>SENAI-SP • 20h • 2026</p></div>
+            <a href="../static/senaicinco.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Competência Transversal - Segurança no Trabalho</h4><p>SENAI-SP • 14h • 2026</p></div>
+            <a href="../static/senaiseis.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Acelerando a Transição para a Economia Circular</h4><p>SENAI-SP • 4h • 2026</p></div>
+            <a href="../static/senaisete.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Ciclos de Retorno para Economia Circular</h4><p>SENAI-SP • 4h • 2026</p></div>
+            <a href="../static/senaioito.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+          <li class="cert-item">
+            <div><h4>Fundamentos e Ações da Economia Circular</h4><p>SENAI-SP • 4h • 2026</p></div>
+            <a href="../static/senainove.png" target="_blank" class="pill-btn">Ver certificado</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="container">
+        <h3>Contato</h3>
+        <p>Disponível para oportunidades de estágio e projetos na área de Desenvolvimento de Sistemas.</p>
+        <div class="contact-links">
+          <a href="mailto:belumzete@gmail.com" class="btn btn-dark">belumzete@gmail.com</a>
+          <a href="https://github.com/belumzete" target="_blank" rel="noopener noreferrer" class="pill-btn">GitHub (belumzete) ↗</a>
+          <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank" rel="noopener noreferrer" class="pill-btn">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© Anna Belum • 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
